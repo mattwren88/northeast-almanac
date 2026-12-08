@@ -1,0 +1,9 @@
+name = "almanac-feedback"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+GITHUB_REPO = "mattwren88/northeast-almanac"
+ALLOWED_ORIGINS = "https://northeastalmanac.com,https://www.northeastalmanac.com,http://localhost:5173"
+
+# Secret (not in this file): GITHUB_TOKEN — set with `npx wrangler secret put GITHUB_TOKEN`

@@ -7,6 +7,7 @@ import { MapView, WeekendView, ListView, EventDrawer, WeekendPlan, DayModal } fr
 import { SOURCES, COMMUNITY_SOURCES, COLLEGE_SOURCES, WEATHER_SOURCE } from './data/sources.js';
 import { useTheme } from './theme.js';
 import { HORIZON_DAYS, MAX_WEEK } from './lib/constants.js';
+import { FEEDBACK_URL } from './data/feedback.js';
 
 function RefreshStamp({ generatedAt, eventStatus }) {
   if (eventStatus === 'mock') {
@@ -1039,6 +1040,13 @@ function AboutModal({ onClose, generatedAt }) {
           </p>
         </section>
 
+        {FEEDBACK_URL && (
+          <section className="about-section" id="feedback">
+            <h3>Corrections, bugs & ideas</h3>
+            <FeedbackForm />
+          </section>
+        )}
+
         <section className="about-section">
           <h3>What this isn't</h3>
           <ul>
@@ -1075,6 +1083,104 @@ function AboutModal({ onClose, generatedAt }) {
         </section>
       </aside>
     </div>
+  );
+}
+
+function FeedbackForm() {
+  const [kind, setKind] = useState('correction');
+  const [message, setMessage] = useState('');
+  const [website, setWebsite] = useState('');
+  const [status, setStatus] = useState('idle'); // idle | sending | sent | error
+  const [error, setError] = useState('');
+
+  const submit = async e => {
+    e.preventDefault();
+    setStatus('sending');
+    setError('');
+    try {
+      const res = await fetch(FEEDBACK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ kind, message, website, page: window.location.href }),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(body.error || 'Something went wrong');
+      setStatus('sent');
+      setMessage('');
+    } catch (err) {
+      setError(err.message);
+      setStatus('error');
+    }
+  };
+
+  if (status === 'sent') {
+    return (
+      <p>
+        Thanks — it’s logged. Usually fixed within a day.{' '}
+        <button className="colophon-link" onClick={() => setStatus('idle')}>
+          Send another
+        </button>
+      </p>
+    );
+  }
+
+  return (
+    <form className="feedback-form" onSubmit={submit}>
+      <p>
+        Run a venue and want a listing pulled? Spot a wrong time, a bug, or have an idea? Send it
+        here.
+      </p>
+      <div className="feedback-kinds" role="radiogroup" aria-label="Type">
+        {[
+          ['correction', 'Correction'],
+          ['bug', 'Bug'],
+          ['feature', 'Idea'],
+        ].map(([value, label]) => (
+          <label key={value} className={kind === value ? 'on' : ''}>
+            <input
+              type="radio"
+              name="kind"
+              value={value}
+              checked={kind === value}
+              onChange={() => setKind(value)}
+            />
+            {label}
+          </label>
+        ))}
+      </div>
+      <label className="feedback-label" htmlFor="feedback-message">
+        Message
+      </label>
+      <textarea
+        id="feedback-message"
+        rows={4}
+        required
+        minLength={5}
+        maxLength={4000}
+        value={message}
+        onChange={e => setMessage(e.target.value)}
+      />
+      <input
+        className="feedback-hp"
+        type="text"
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        value={website}
+        onChange={e => setWebsite(e.target.value)}
+      />
+      <div className="feedback-row">
+        <button type="submit" className="feedback-send" disabled={status === 'sending'}>
+          {status === 'sending' ? 'Sending…' : 'Send'}
+        </button>
+        <span className="feedback-note">
+          {status === 'error'
+            ? error
+            : 'Posted publicly as a GitHub issue — leave out personal details.'}
+        </span>
+      </div>
+    </form>
   );
 }
 
