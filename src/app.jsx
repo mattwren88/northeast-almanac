@@ -656,9 +656,8 @@ export function App() {
         </div>
         <div className="mast-rule thin" />
         <div className="mast-tagline">
-          A standing chronicle of markets, gallery openings, hikes, dive bars, opera-house touring
-          acts, and other goings-on across the Lackawanna, Wyoming, and Pocono valleys — refreshed
-          daily at dawn.
+          Markets, gallery openings, hikes, shows, and whatever else is going on around Scranton,
+          Wilkes-Barre, and the Poconos. Updated every morning.
         </div>
         <RefreshStamp generatedAt={generatedAt} eventStatus={eventStatus} />
       </header>
@@ -992,9 +991,9 @@ function AboutModal({ onClose, generatedAt }) {
         <h2 className="about-title">How this almanac is made</h2>
 
         <p className="about-lede">
-          A weekend planner for Northeast Pennsylvania, kept by one person and refreshed each
-          morning. Listings come from public calendars run by the venues themselves, and every entry
-          links back to its source.
+          A calendar of things to do in Northeast PA. Every morning it pulls from the public
+          calendars that venues and towns already keep, and puts them in one place. Every listing
+          links back to where it came from.
         </p>
 
         <section className="about-section">
@@ -1029,19 +1028,14 @@ function AboutModal({ onClose, generatedAt }) {
             </li>
           </ul>
           <p className="about-fine">
-            Only titles and short excerpts are fetched, each linked back to its original page.
-            Requests carry a named User-Agent so site owners can reach us. Colleges are on by
-            default; uncheck them in Filters if the academic dates get noisy.
+            Only the title and a short description are pulled, with a link to the original. College
+            events are on by default; turn them off in Filters if they’re clutter.
           </p>
         </section>
 
         <section className="about-section">
           <h3>Refresh</h3>
-          <p>
-            A GitHub Action runs the scraper daily at <strong>06:00 ET</strong>. When something has
-            changed, a fresh <code>events.json</code>
-            is committed and the page picks it up on next load.
-          </p>
+          <p>The calendar updates every morning around 6 a.m. Eastern.</p>
           <p className="about-fine">
             Last refreshed: <strong>{refreshed}</strong>
           </p>
@@ -1050,8 +1044,8 @@ function AboutModal({ onClose, generatedAt }) {
         <section className="about-section">
           <h3>Coverage</h3>
           <p>
-            Lackawanna, Luzerne, Wayne, Monroe, and Carbon counties. Anything outside roughly
-            40.80–41.70°N, 76.05–75.05°W is dropped before publication.
+            Lackawanna, Luzerne, Wayne, Monroe, and Carbon counties. Events outside that area are
+            left out.
           </p>
         </section>
 
@@ -1063,12 +1057,12 @@ function AboutModal({ onClose, generatedAt }) {
         )}
 
         <section className="about-section">
-          <h3>What this isn't</h3>
+          <h3>The fine print</h3>
           <ul>
-            <li>Not commercial — no ads, no tracking, no email capture, no account to make.</li>
-            <li>Not a republication — short excerpts only, every one linked back to its source.</li>
+            <li>No ads, no tracking, no sign-up.</li>
+            <li>Short descriptions only. Click through for the full details.</li>
             <li>
-              Not exhaustive — only events with a date, a location, and a public listing show up.
+              It won’t have everything — only events with a date, a place, and a public listing.
             </li>
           </ul>
         </section>
@@ -1107,7 +1101,7 @@ function FeedbackForm() {
   if (status === 'sent') {
     return (
       <p>
-        Thanks — it’s logged. Usually fixed within a day.{' '}
+        Thanks, got it.{' '}
         <button className="colophon-link" onClick={() => setStatus('idle')}>
           Send another
         </button>
@@ -1117,10 +1111,7 @@ function FeedbackForm() {
 
   return (
     <form className="feedback-form" onSubmit={submit}>
-      <p>
-        Run a venue and want a listing pulled? Spot a wrong time, a bug, or have an idea? Send it
-        here.
-      </p>
+      <p>Wrong time? Broken page? Want your event taken down, or have an idea? Let me know.</p>
       <div className="feedback-kinds" role="radiogroup" aria-label="Type">
         {[
           ['correction', 'Correction'],
@@ -1166,9 +1157,7 @@ function FeedbackForm() {
           {status === 'sending' ? 'Sending…' : 'Send'}
         </button>
         <span className="feedback-note">
-          {status === 'error'
-            ? error
-            : 'Posted publicly as a GitHub issue — leave out personal details.'}
+          {status === 'error' ? error : 'Posted publicly, so leave out personal details.'}
         </span>
       </div>
     </form>
