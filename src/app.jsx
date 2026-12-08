@@ -1057,30 +1057,6 @@ function AboutModal({ onClose, generatedAt }) {
             </li>
           </ul>
         </section>
-
-        <section className="about-section">
-          <h3>Colophon</h3>
-          <p className="about-fine">
-            Set in Newsreader and Instrument Serif, with JetBrains Mono for the marginalia. Maps by{' '}
-            <a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer">
-              Leaflet
-            </a>{' '}
-            over{' '}
-            <a
-              href="https://www.openstreetmap.org/copyright"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              OpenStreetMap
-            </a>{' '}
-            tiles. Built with React, hosted on GitHub Pages, scraper in Node — no backend, no
-            database, just a folder of static files.
-          </p>
-          <p className="about-fine">
-            Code released under the MIT License. Event data belongs to the venues that publish it;
-            this site only points at it.
-          </p>
-        </section>
       </aside>
     </div>
   );
