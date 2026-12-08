@@ -1040,22 +1040,6 @@ function AboutModal({ onClose, generatedAt }) {
         </section>
 
         <section className="about-section">
-          <h3>Corrections & removals</h3>
-          <p>
-            If you run a venue or source above and want a listing pulled, the cadence changed, or
-            your name spelled right — open an issue at{' '}
-            <a
-              href="https://github.com/mattwren88/northeast-almanac/issues"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              github.com/mattwren88/northeast-almanac/issues
-            </a>
-            . Usually fixed within a day.
-          </p>
-        </section>
-
-        <section className="about-section">
           <h3>What this isn't</h3>
           <ul>
             <li>Not commercial — no ads, no tracking, no email capture, no account to make.</li>
@@ -1085,27 +1069,10 @@ function AboutModal({ onClose, generatedAt }) {
             database, just a folder of static files.
           </p>
           <p className="about-fine">
-            Code released under the{' '}
-            <a
-              href="https://github.com/mattwren88/northeast-almanac/blob/main/LICENSE"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              MIT License
-            </a>
-            . Event data belongs to the venues that publish it; this site only points at it.
+            Code released under the MIT License. Event data belongs to the venues that publish it;
+            this site only points at it.
           </p>
         </section>
-
-        <footer className="about-foot">
-          <a
-            href="https://github.com/mattwren88/northeast-almanac"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Source code on GitHub →
-          </a>
-        </footer>
       </aside>
     </div>
   );

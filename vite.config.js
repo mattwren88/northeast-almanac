@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// GitHub Pages serves from a subpath; local dev serves from the root.
-export default defineConfig(({ command }) => ({
-  base: command === 'build' ? '/northeast-almanac/' : '/',
+// Served from the root of the custom domain (northeastalmanac.com).
+export default defineConfig(() => ({
+  base: '/',
   plugins: [react()],
   build: {
     // MapLibre's own chunk is ~1 MB (285 kB gzip). It's lazy-loaded by the Map
