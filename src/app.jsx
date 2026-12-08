@@ -891,31 +891,7 @@ export function App() {
           </div>
         </div>
         <div className="colophon-fine">
-          © {new Date().getFullYear()} Matt Wren · Code under the{' '}
-          <a
-            href="https://github.com/mattwren88/northeast-almanac/blob/main/LICENSE"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            MIT License
-          </a>
-          {' · '}
-          <a
-            href="https://github.com/mattwren88/northeast-almanac"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Source on GitHub
-          </a>
-          {' · '}
-          <a
-            href="https://github.com/mattwren88/northeast-almanac/issues"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Corrections
-          </a>
-          . Event data belongs to the venues that publish it.
+          Code under the MIT License. Event data belongs to the venues that publish it.
         </div>
       </footer>
 
