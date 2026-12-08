@@ -1,3 +1,3 @@
-// Where the feedback form posts. Fill in once the Cloudflare Worker in
-// worker/ is deployed; while empty, the form stays hidden.
-export const FEEDBACK_URL = '';
+// Where the feedback form posts: the Cloudflare Worker in worker/, which files
+// each message as a GitHub issue. Set to '' to hide the form.
+export const FEEDBACK_URL = 'https://almanac-feedback.nealmanac.workers.dev';
