@@ -27,12 +27,18 @@
 //   news.wilkes.edu          — Disallow: (empty) plus one old post. ✓
 //   www.kings.edu            — User-agent: * with no Disallow lines. ✓
 //   www.northampton.edu      — Disallows /today/, /_move/ etc.; /events/_data/ not blocked. ✓
+// robots.txt review (verified 2026-12-12):
+//   events.dcnr.pa.gov       — Crawl-Delay: 1; disallows calendar/search HTML views
+//                              but not /api/. We page the JSON API with a 1s gap. ✓
 // Re-verify if you fork this and aim a new UA at any of them.
 //
 // `town`/`coords` on a source are the fallback location for events that carry
 // no venue of their own (all college feeds; some Tribe feeds like Osterhout).
 // `filter` (uos-json only) keeps just events whose fields match — NCC's feed is
 // college-wide, so we take only the Pocono campus.
+// `bbox` (optional) widens the area for one source past the shared BBOX — DCNR
+// uses it to take in the state parks just outside it (Ricketts Glen to the
+// west, Salt Springs to the north). Keep it inside the map's maxBounds.
 
 export const SOURCES = [
   {
@@ -116,6 +122,15 @@ export const SOURCES = [
     api: 'https://www.countrysideconservancy.org/wp-json/tribe/events/v1/events',
     town: 'La Plume',
     coords: [41.5868, -75.7825],
+  },
+  {
+    id: 'dcnr',
+    name: 'PA State Parks & Forests (DCNR)',
+    audience: 'community',
+    type: 'localist',
+    home: 'https://events.dcnr.pa.gov/',
+    api: 'https://events.dcnr.pa.gov/api/2/events',
+    bbox: { latMin: 40.8, latMax: 41.95, lngMin: -76.4, lngMax: -75.05 },
   },
   {
     id: 'uosc',
