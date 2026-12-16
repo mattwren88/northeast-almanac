@@ -1,107 +1,52 @@
 {
-  "generatedAt": "2026-12-16T04:41:55.207Z",
+  "generatedAt": "2026-12-16T19:50:33.498Z",
   "anchorDate": "2026-12-16",
   "horizonDays": 42,
   "source": "DiscoverNEPA + Happenings Magazine + Lackawanna County Library System + City of Scranton + Eastern Monroe Public Library + Osterhout Free Library + Waverly Community House + Scranton Cultural Center + Countryside Conservancy + Wilkes University + University of Scranton + Marywood University + Keystone College + King's College + Northampton CC – Monroe Campus + open-meteo",
   "weather": [
     {
       "day": 0,
-      "label": "Tue",
-      "cond": "rain",
-      "icon": "☂",
-      "high": 60,
-      "low": 43,
-      "rain": 96,
-      "sunrise": "07:21",
-      "sunset": "16:33",
-      "hours": [
-        {
-          "h": 6,
-          "temp": 57,
-          "rain": 2,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 9,
-          "temp": 58,
-          "rain": 7,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 12,
-          "temp": 57,
-          "rain": 29,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 15,
-          "temp": 57,
-          "rain": 14,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 18,
-          "temp": 52,
-          "rain": 58,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 21,
-          "temp": 47,
-          "rain": 95,
-          "cond": "rain",
-          "icon": "☂"
-        }
-      ]
-    },
-    {
-      "day": 1,
       "label": "Wed",
       "cond": "snow",
       "icon": "❄",
-      "high": 43,
+      "high": 42,
       "low": 32,
-      "rain": 62,
+      "rain": 44,
       "sunrise": "07:22",
       "sunset": "16:34",
       "hours": [
         {
           "h": 6,
-          "temp": 35,
-          "rain": 27,
-          "cond": "snow",
-          "icon": "❄"
+          "temp": 37,
+          "rain": 22,
+          "cond": "cloud",
+          "icon": "☁"
         },
         {
           "h": 9,
-          "temp": 33,
-          "rain": 51,
+          "temp": 34,
+          "rain": 32,
           "cond": "snow",
           "icon": "❄"
         },
         {
           "h": 12,
-          "temp": 35,
-          "rain": 16,
+          "temp": 34,
+          "rain": 6,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 15,
           "temp": 33,
-          "rain": 14,
+          "rain": 5,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 18,
           "temp": 32,
-          "rain": 2,
+          "rain": 1,
           "cond": "cloud",
           "icon": "☁"
         },
@@ -109,6 +54,61 @@
           "h": 21,
           "temp": 32,
           "rain": 0,
+          "cond": "partly",
+          "icon": "⛅"
+        }
+      ]
+    },
+    {
+      "day": 1,
+      "label": "Thu",
+      "cond": "cloud",
+      "icon": "☁",
+      "high": 40,
+      "low": 32,
+      "rain": 2,
+      "sunrise": "07:23",
+      "sunset": "16:34",
+      "hours": [
+        {
+          "h": 6,
+          "temp": 32,
+          "rain": 0,
+          "cond": "sun",
+          "icon": "☀"
+        },
+        {
+          "h": 9,
+          "temp": 34,
+          "rain": 0,
+          "cond": "sun",
+          "icon": "☀"
+        },
+        {
+          "h": 12,
+          "temp": 39,
+          "rain": 0,
+          "cond": "sun",
+          "icon": "☀"
+        },
+        {
+          "h": 15,
+          "temp": 39,
+          "rain": 0,
+          "cond": "sun",
+          "icon": "☀"
+        },
+        {
+          "h": 18,
+          "temp": 33,
+          "rain": 1,
+          "cond": "cloud",
+          "icon": "☁"
+        },
+        {
+          "h": 21,
+          "temp": 33,
+          "rain": 1,
           "cond": "cloud",
           "icon": "☁"
         }
@@ -116,214 +116,159 @@
     },
     {
       "day": 2,
-      "label": "Thu",
-      "cond": "cloud",
-      "icon": "☁",
-      "high": 40,
-      "low": 32,
-      "rain": 0,
+      "label": "Fri",
+      "cond": "rain",
+      "icon": "☂",
+      "high": 39,
+      "low": 31,
+      "rain": 11,
       "sunrise": "07:23",
       "sunset": "16:34",
       "hours": [
         {
           "h": 6,
-          "temp": 32,
-          "rain": 0,
-          "cond": "partly",
-          "icon": "⛅"
+          "temp": 33,
+          "rain": 2,
+          "cond": "cloud",
+          "icon": "☁"
         },
         {
           "h": 9,
-          "temp": 33,
-          "rain": 0,
+          "temp": 34,
+          "rain": 11,
           "cond": "sun",
           "icon": "☀"
         },
         {
           "h": 12,
-          "temp": 38,
-          "rain": 0,
-          "cond": "partly",
-          "icon": "⛅"
+          "temp": 39,
+          "rain": 11,
+          "cond": "cloud",
+          "icon": "☁"
         },
         {
           "h": 15,
           "temp": 39,
-          "rain": 0,
+          "rain": 10,
+          "cond": "cloud",
+          "icon": "☁"
+        },
+        {
+          "h": 18,
+          "temp": 35,
+          "rain": 10,
           "cond": "partly",
           "icon": "⛅"
         },
         {
-          "h": 18,
-          "temp": 33,
-          "rain": 0,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
           "h": 21,
-          "temp": 33,
+          "temp": 32,
           "rain": 0,
-          "cond": "cloud",
-          "icon": "☁"
+          "cond": "sun",
+          "icon": "☀"
         }
       ]
     },
     {
       "day": 3,
-      "label": "Fri",
-      "cond": "cloud",
-      "icon": "☁",
-      "high": 40,
-      "low": 30,
-      "rain": 1,
-      "sunrise": "07:23",
-      "sunset": "16:34",
-      "hours": [
-        {
-          "h": 6,
-          "temp": 31,
-          "rain": 1,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 9,
-          "temp": 35,
-          "rain": 0,
-          "cond": "partly",
-          "icon": "⛅"
-        },
-        {
-          "h": 12,
-          "temp": 39,
-          "rain": 0,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 15,
-          "temp": 38,
-          "rain": 0,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 18,
-          "temp": 35,
-          "rain": 0,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 21,
-          "temp": 32,
-          "rain": 0,
-          "cond": "sun",
-          "icon": "☀"
-        }
-      ]
-    },
-    {
-      "day": 4,
       "label": "Sat",
       "cond": "cloud",
       "icon": "☁",
-      "high": 37,
+      "high": 35,
       "low": 30,
-      "rain": 1,
+      "rain": 0,
       "sunrise": "07:24",
       "sunset": "16:35",
       "hours": [
         {
           "h": 6,
-          "temp": 31,
-          "rain": 1,
+          "temp": 30,
+          "rain": 0,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 9,
-          "temp": 32,
+          "temp": 31,
           "rain": 0,
-          "cond": "partly",
-          "icon": "⛅"
+          "cond": "cloud",
+          "icon": "☁"
         },
         {
           "h": 12,
-          "temp": 36,
+          "temp": 34,
           "rain": 0,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 15,
-          "temp": 36,
+          "temp": 35,
           "rain": 0,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 18,
-          "temp": 32,
+          "temp": 31,
           "rain": 0,
-          "cond": "cloud",
-          "icon": "☁"
+          "cond": "sun",
+          "icon": "☀"
         },
         {
           "h": 21,
-          "temp": 31,
+          "temp": 30,
           "rain": 0,
-          "cond": "cloud",
-          "icon": "☁"
+          "cond": "partly",
+          "icon": "⛅"
         }
       ]
     },
     {
-      "day": 5,
+      "day": 4,
       "label": "Sun",
       "cond": "cloud",
       "icon": "☁",
-      "high": 36,
-      "low": 29,
+      "high": 38,
+      "low": 30,
       "rain": 8,
       "sunrise": "07:24",
       "sunset": "16:35",
       "hours": [
         {
           "h": 6,
-          "temp": 29,
-          "rain": 3,
-          "cond": "cloud",
-          "icon": "☁"
-        },
-        {
-          "h": 9,
           "temp": 31,
           "rain": 3,
           "cond": "cloud",
           "icon": "☁"
         },
         {
+          "h": 9,
+          "temp": 32,
+          "rain": 5,
+          "cond": "cloud",
+          "icon": "☁"
+        },
+        {
           "h": 12,
-          "temp": 35,
-          "rain": 3,
+          "temp": 36,
+          "rain": 5,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 15,
-          "temp": 36,
-          "rain": 6,
+          "temp": 37,
+          "rain": 5,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 18,
           "temp": 35,
-          "rain": 6,
-          "cond": "cloud",
-          "icon": "☁"
+          "rain": 5,
+          "cond": "sun",
+          "icon": "☀"
         },
         {
           "h": 21,
@@ -335,161 +280,243 @@
       ]
     },
     {
-      "day": 6,
+      "day": 5,
       "label": "Mon",
       "cond": "cloud",
       "icon": "☁",
-      "high": 43,
-      "low": 34,
+      "high": 42,
+      "low": 31,
       "rain": 8,
       "sunrise": "07:25",
       "sunset": "16:36",
       "hours": [
         {
           "h": 6,
-          "temp": 34,
-          "rain": 6,
+          "temp": 32,
+          "rain": 5,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 9,
-          "temp": 37,
+          "temp": 34,
           "rain": 1,
-          "cond": "cloud",
-          "icon": "☁"
+          "cond": "partly",
+          "icon": "⛅"
         },
         {
           "h": 12,
-          "temp": 42,
+          "temp": 40,
           "rain": 1,
-          "cond": "cloud",
-          "icon": "☁"
+          "cond": "partly",
+          "icon": "⛅"
         },
         {
           "h": 15,
           "temp": 42,
+          "rain": 1,
+          "cond": "sun",
+          "icon": "☀"
+        },
+        {
+          "h": 18,
+          "temp": 38,
+          "rain": 1,
+          "cond": "sun",
+          "icon": "☀"
+        },
+        {
+          "h": 21,
+          "temp": 37,
+          "rain": 0,
+          "cond": "sun",
+          "icon": "☀"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "label": "Tue",
+      "cond": "cloud",
+      "icon": "☁",
+      "high": 50,
+      "low": 35,
+      "rain": 2,
+      "sunrise": "07:25",
+      "sunset": "16:36",
+      "hours": [
+        {
+          "h": 6,
+          "temp": 35,
           "rain": 0,
           "cond": "partly",
           "icon": "⛅"
         },
         {
-          "h": 18,
+          "h": 9,
           "temp": 40,
+          "rain": 0,
+          "cond": "sun",
+          "icon": "☀"
+        },
+        {
+          "h": 12,
+          "temp": 48,
+          "rain": 0,
+          "cond": "partly",
+          "icon": "⛅"
+        },
+        {
+          "h": 15,
+          "temp": 48,
+          "rain": 0,
+          "cond": "cloud",
+          "icon": "☁"
+        },
+        {
+          "h": 18,
+          "temp": 44,
           "rain": 0,
           "cond": "cloud",
           "icon": "☁"
         },
         {
           "h": 21,
-          "temp": 37,
-          "rain": 1,
-          "cond": "partly",
-          "icon": "⛅"
+          "temp": 44,
+          "rain": 2,
+          "cond": "cloud",
+          "icon": "☁"
         }
       ]
     },
     {
       "day": 7,
-      "label": "Tue",
-      "cond": "cloud",
-      "icon": "☁",
-      "high": 48,
-      "low": 33,
-      "rain": 4,
-      "sunrise": "07:25",
-      "sunset": "16:36"
-    },
-    {
-      "day": 8,
       "label": "Wed",
       "cond": "rain",
       "icon": "☂",
-      "high": 53,
-      "low": 37,
-      "rain": 48,
+      "high": 52,
+      "low": 42,
+      "rain": 62,
+      "sunrise": "07:26",
+      "sunset": "16:37"
+    },
+    {
+      "day": 8,
+      "label": "Thu",
+      "cond": "rain",
+      "icon": "☂",
+      "high": 64,
+      "low": 35,
+      "rain": 73,
       "sunrise": "07:26",
       "sunset": "16:37"
     },
     {
       "day": 9,
-      "label": "Thu",
-      "cond": "rain",
-      "icon": "☂",
-      "high": 66,
-      "low": 51,
-      "rain": 68,
-      "sunrise": "07:26",
-      "sunset": "16:37"
-    },
-    {
-      "day": 10,
       "label": "Fri",
       "cond": "rain",
       "icon": "☂",
-      "high": 65,
-      "low": 32,
-      "rain": 55,
+      "high": 35,
+      "low": 29,
+      "rain": 43,
       "sunrise": "07:27",
       "sunset": "16:38"
     },
     {
-      "day": 11,
+      "day": 10,
       "label": "Sat",
-      "cond": "snow",
-      "icon": "❄",
-      "high": 32,
-      "low": 26,
-      "rain": 10,
+      "cond": "cloud",
+      "icon": "☁",
+      "high": 40,
+      "low": 29,
+      "rain": 7,
+      "sunrise": "07:27",
+      "sunset": "16:39"
+    },
+    {
+      "day": 11,
+      "label": "Sun",
+      "cond": "cloud",
+      "icon": "☁",
+      "high": 35,
+      "low": 29,
+      "rain": 13,
       "sunrise": "07:27",
       "sunset": "16:39"
     },
     {
       "day": 12,
-      "label": "Sun",
+      "label": "Mon",
       "cond": "cloud",
       "icon": "☁",
-      "high": 33,
-      "low": 26,
-      "rain": 20,
-      "sunrise": "07:27",
-      "sunset": "16:39"
-    },
-    {
-      "day": 13,
-      "label": "Mon",
-      "cond": "partly",
-      "icon": "⛅",
-      "high": 44,
-      "low": 27,
-      "rain": 13,
+      "high": 35,
+      "low": 28,
+      "rain": 11,
       "sunrise": "07:28",
       "sunset": "16:40"
     },
     {
-      "day": 14,
+      "day": 13,
       "label": "Tue",
-      "cond": "rain",
-      "icon": "☂",
-      "high": 45,
-      "low": 32,
-      "rain": 13,
+      "cond": "snow",
+      "icon": "❄",
+      "high": 33,
+      "low": 29,
+      "rain": 11,
       "sunrise": "07:28",
       "sunset": "16:41"
     },
     {
-      "day": 15,
+      "day": 14,
       "label": "Wed",
       "cond": "rain",
       "icon": "☂",
-      "high": 47,
-      "low": 35,
-      "rain": 9,
+      "high": 43,
+      "low": 33,
+      "rain": 20,
+      "sunrise": "07:28",
+      "sunset": "16:42"
+    },
+    {
+      "day": 15,
+      "label": "Thu",
+      "cond": "rain",
+      "icon": "☂",
+      "high": 46,
+      "low": 36,
+      "rain": 30,
       "sunrise": "07:28",
       "sunset": "16:42"
     }
   ],
   "events": [
+    {
+      "id": "hm-10020909",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 0,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-16/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "0-wilkes-barre"
+    },
     {
       "id": "dn-551723",
       "title": "Rockettes with Martz Trailways",
@@ -542,6 +569,32 @@
       "url": "https://discovernepa.com/event/hometown-farmers-market/2026-12-16/",
       "recurring": null,
       "source": "dn",
+      "audience": "community"
+    },
+    {
+      "id": "empl-30837",
+      "title": "Preschool Storytime",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 0,
+      "start": "08:00",
+      "end": "17:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/preschool-storytime-32/",
+      "recurring": null,
+      "source": "empl",
       "audience": "community"
     },
     {
@@ -732,6 +785,33 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "0-scranton"
+    },
+    {
+      "id": "ost-10006805",
+      "title": "December Storytime!",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 0,
+      "start": "10:30",
+      "end": "10:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Kids can join us in the Children’s Department every Wednesday at 10:30AM for storytime! Enjoy stories, songs, crafts, and more! No need to register; just stop in! For more information, please call 570-823-0156, ext 217. We hope to see you there!",
+      "tags": [],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/december-storytime-2/2026-12-16/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "0-wilkes-barre"
     },
     {
       "id": "lcl-10011127",
@@ -975,6 +1055,119 @@
       "cluster": "0-scranton"
     },
     {
+      "id": "ost-21934",
+      "title": "Winter Bingo Night",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 0,
+      "start": "17:00",
+      "end": "19:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "❄️🎄 B-I-N-G-O! It’s time for Winter Bingo Night! 🎄❄️ Teens and young adults, join us at the Osterhout Free Library for an evening of winter fun! Play bingo, win prizes, enjoy some tasty goodies, and settle in for a cozy movie. Why choose one activity when you can enjoy them all? 😉 📅 Wednesday, December 16, 2026 ⏰ 5",
+      "tags": [
+        "bingo",
+        "movie",
+        "prizes",
+        "snacks and refreshments served"
+      ],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/winter-bingo-night-2/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "0-wilkes-barre"
+    },
+    {
+      "id": "hm-10006658",
+      "title": "Vinyasa Yoga",
+      "venue": "The Greenhouse Project",
+      "town": "Scranton",
+      "day": 0,
+      "start": "17:30",
+      "end": "18:30",
+      "category": "community",
+      "price": "$10",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Join us for vinyasa yoga flow Wednesday nights 5:30 PM led by Heather Solimini. A $10 donation suggested and appreciated but more or less is good too. Bring your mat and wear layers. We will be outside weather permitting, under the trees in the grass: think sunscreen, sunglasses, water. Experience the power and healing",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/vinyasa-yoga-2/2026-12-16/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "0-scranton"
+    },
+    {
+      "id": "hm-10010239",
+      "title": "Vinyasa Yoga Flow with The Greenhouse Project",
+      "venue": "The Greenhouse Project",
+      "town": "Scranton",
+      "day": 0,
+      "start": "17:30",
+      "end": "18:30",
+      "category": "community",
+      "price": "$10",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Vinyasa Yoga Flow (In Person) Instructor: Heather Solimini Ongoing: Wednesdays 5:30 pm (at The Greenhouse Project, Scranton) Experience the power and healing of yoga in the good energy of the greenhouse. These in-person, small-group sessions are casual and uplifting. Join us for Vinyasa Yoga Flow Wednesday nights at 5:",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/vinyasa-yoga-flow-with-the-greenhouse-project/2026-12-16/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "0-scranton"
+    },
+    {
+      "id": "ost-22097",
+      "title": "Lego Club: Freezing Fun!",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 0,
+      "start": "17:30",
+      "end": "19:00",
+      "category": "nightlife",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "On Wednesday, December 16th, kids are invited to the Children’s Department for Lego Club! Join us from 5:30-7PM to build based on the theme “freezing fun!” At the end of the club, your creations will be put on display until the next Lego Club! Registration is required, as space is limited. To register, please call 570-",
+      "tags": [],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/lego-club-freezing-fun/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "0-wilkes-barre"
+    },
+    {
       "id": "wch-10168968",
       "title": "Zumba",
       "venue": "TBA",
@@ -1032,7 +1225,8 @@
       "url": "https://news.wilkes.edu/event/sit-stitch-at-sordoni-art-gallery-3/",
       "recurring": null,
       "source": "wilk",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "0-wilkes-barre"
     },
     {
       "id": "dn-10069573",
@@ -1298,7 +1492,35 @@
       "url": "https://www.kings.edu/events/2026/12/otd-virtual-information-session-2.html",
       "recurring": null,
       "source": "king",
-      "audience": "college"
+      "audience": "college",
+      "cluster": "0-wilkes-barre"
+    },
+    {
+      "id": "hm-10020910",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 1,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-17/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "1-wilkes-barre"
     },
     {
       "id": "wch-10169128",
@@ -1570,6 +1792,86 @@
       "cluster": "1-clarks summit"
     },
     {
+      "id": "hm-10006889",
+      "title": "Yoga for Stress Relief",
+      "venue": "Nay Aug Park",
+      "town": "Scranton",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "$2",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Traditional Home Health Care and The Greenhouse Project will be hosting Yoga for Healing with Mindy Hill every Thursday at 1pm. Start: 1pm Location: Nay Aug’s Schemelfenig Pavilion. Outdoors weather permitting. In the pavilion in case of rain. Bring a mat or a folding chair. Low level beginners slow flow yoga, meditati",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-stress-relief/2026-12-17/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "1-scranton"
+    },
+    {
+      "id": "hm-10007213",
+      "title": "Yoga for Stress Relief with The Greenhouse Project",
+      "venue": "Nay Aug Park",
+      "town": "Scranton",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "$2",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Traditional Home Health Care and The Greenhouse Project will be hosting Yoga for Healing with Mindy Hill every Thursday at 1pm. Start: 1pm Location: Nay Aug’s Schemelfenig Pavilion. Outdoors weather permitting. In the pavilion in case of rain. Bring a mat or a folding chair. Low level beginners slow flow yoga, meditati",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-stress-relief-with-the-greenhouse-project/2026-12-17/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "1-scranton"
+    },
+    {
+      "id": "hm-10007872",
+      "title": "Yoga for Healing with The Greenhouse Project",
+      "venue": "The Throop Civic Center",
+      "town": "Throop",
+      "day": 1,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "Donations Welcome",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "January, February, & March Tuesdays @ 11:30-12:30 Thursdays @ 1:00-2:00 (In Person at The Throop Civic Center) Instructor Mindy Hill leads these twice-weekly gentle yoga classes, focused on healing in the body and mind. Enjoy the healing benefit of gentle yoga, meditation, mindfulness and deep breathing exercises. Free",
+      "tags": [],
+      "coords": {
+        "x": 0.4433999999999969,
+        "y": 0.27588888888888763
+      },
+      "lat": 41.4517,
+      "lng": -75.6066,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-healing-with-the-greenhouse-project/2026-12-17/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "dn-10062525",
       "title": "Carbondale Farmers Market",
       "venue": "Carbondale Farmers Market",
@@ -1758,6 +2060,35 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "1-scranton"
+    },
+    {
+      "id": "ost-22056",
+      "title": "Book Edge Painting",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 1,
+      "start": "17:00",
+      "end": "18:30",
+      "category": "art",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Decorate your own book edge using one of our stencils! All supplies are included except the book. This event is for adults only, and registration must be completed online. There is a $5.00 fee. To register, visit this link: https://osterhout.info/book-edge-painting/",
+      "tags": [
+        "crafts"
+      ],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/book-edge-painting/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "1-wilkes-barre"
     },
     {
       "id": "dn-10062218",
@@ -2142,6 +2473,33 @@
       "cluster": "1-clarks summit"
     },
     {
+      "id": "hm-10020911",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 2,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-18/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "2-wilkes-barre"
+    },
+    {
       "id": "mary-http___uid_trumba_com_event_1376565796",
       "title": "Official Graduation Date for Students Fulfilling Degree Requirements in Fall Semester",
       "venue": "Marywood University",
@@ -2388,6 +2746,36 @@
       "cluster": "2-clarks summit"
     },
     {
+      "id": "ost-22062",
+      "title": "Friday Movie Matinee: The Man Who Came to Dinner",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 2,
+      "start": "13:00",
+      "end": "15:00",
+      "category": "food",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Join us for a free showing of The Man Who Came to Dinner. An acerbic critic wreaks havoc when a hip injury forces him to move in with a Midwestern family. (IMDb) This film runs for 1 hour and 53 minutes. This is a free event sponsored by the Elizabeth Walter Estate and the Friends of the Osterhout Free Library.",
+      "tags": [
+        "movie",
+        "movies"
+      ],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/friday-movie-matinee-the-man-who-came-to-dinner/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "2-wilkes-barre"
+    },
+    {
       "id": "lcl-10011140",
       "title": "Coloring Club",
       "venue": "Lackawanna County Children’s Library",
@@ -2571,7 +2959,8 @@
       "url": "https://discovernepa.com/event/christmas-on-coal-street/2026-12-18/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "2-wilkes-barre"
     },
     {
       "id": "dn-10069575",
@@ -2654,6 +3043,33 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020631",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 2,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2026-12-18/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "2-wilkes-barre"
+    },
+    {
       "id": "dn-10069016",
       "title": "Jim Thorpe Olde Time Christmas",
       "venue": "Downtown Jim Thorpe",
@@ -2678,6 +3094,33 @@
       "recurring": null,
       "source": "dn",
       "audience": "community"
+    },
+    {
+      "id": "hm-10020912",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 3,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-19/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "3-wilkes-barre"
     },
     {
       "id": "dn-10062457",
@@ -2757,6 +3200,33 @@
       "source": "dn",
       "audience": "community",
       "cluster": "3-scranton"
+    },
+    {
+      "id": "ost-22106",
+      "title": "Snow Globe Day",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 3,
+      "start": "10:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Kids are invited to the Children’s Department on Saturday, December 19th to make their own snow globe! All materials are provided. No need to register; just stop in any time from 10AM to 2PM to participate in this festive DIY! For more information, please call 570-823-0156, ext 217. We hope to see you there!",
+      "tags": [],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/snow-globe-day/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "3-wilkes-barre"
     },
     {
       "id": "dn-10069773",
@@ -2973,7 +3443,8 @@
       "url": "https://discovernepa.com/event/christmas-on-coal-street/2026-12-19/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "3-wilkes-barre"
     },
     {
       "id": "dn-10068990",
@@ -3107,6 +3578,33 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020632",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 3,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2026-12-19/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "3-wilkes-barre"
+    },
+    {
       "id": "dn-579821",
       "title": "Merry Grinchmas Party",
       "venue": "Bourbon City Bar",
@@ -3157,6 +3655,33 @@
       "recurring": null,
       "source": "dn",
       "audience": "community"
+    },
+    {
+      "id": "hm-10020913",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 4,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-20/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "4-wilkes-barre"
     },
     {
       "id": "dn-10069774",
@@ -3210,7 +3735,8 @@
       "url": "https://discovernepa.com/event/christmas-on-coal-street/2026-12-20/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "4-wilkes-barre"
     },
     {
       "id": "dn-575262",
@@ -3395,6 +3921,33 @@
       "recurring": null,
       "source": "dn",
       "audience": "community"
+    },
+    {
+      "id": "hm-10020633",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 4,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2026-12-20/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "4-wilkes-barre"
     },
     {
       "id": "dn-10071060",
@@ -3776,6 +4329,58 @@
       "cluster": "5-scranton"
     },
     {
+      "id": "ost-22076",
+      "title": "Kidz Club: Air Fryer Cookie Baking!",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 5,
+      "start": "18:00",
+      "end": "18:00",
+      "category": "nightlife",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "For this month’s Kidz Club, kids ages 8-12 are invited to the Children’s Department to learn how to make chocolate chip cookies in an air fryer! Join us on Monday, December 21st at 6PM to learn, and taste test, this delicious cookie recipe! Registration is required, as space is limited. To register, please call 570-823",
+      "tags": [],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/kidz-club-air-fryer-cookie-baking/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020914",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 6,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-22/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "dn-10071061",
       "title": "Holiday Treasures Pop-Up Shop",
       "venue": "Luzerne County Historical Society Administrative Offices",
@@ -3825,6 +4430,32 @@
       "url": "https://lclshome.org/event/always-in-stitches/2026-12-22/",
       "recurring": null,
       "source": "lcl",
+      "audience": "community"
+    },
+    {
+      "id": "empl-30758",
+      "title": "Family Holiday Storytime @Smithfieds Library",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 6,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Family Holiday Storytime @Smithfields Ages 3-5. Siblings welcome. Stories and simple craft. Walk-in.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/family-holiday-storytime-smithfieds-library/",
+      "recurring": null,
+      "source": "empl",
       "audience": "community"
     },
     {
@@ -3881,6 +4512,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "6-scranton"
+    },
+    {
+      "id": "hm-10007664",
+      "title": "Yoga for Healing with The Greenhouse Project",
+      "venue": "The Throop Civic Center",
+      "town": "Throop",
+      "day": 6,
+      "start": "11:30",
+      "end": "12:30",
+      "category": "community",
+      "price": "Donations Welcome",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "January, February, & March Tuesdays @ 11:30-12:30 Thursdays @ 1:00-2:00 (In Person at The Throop Civic Center) Instructor Mindy Hill leads these twice-weekly gentle yoga classes, focused on healing in the body and mind. Enjoy the healing benefit of gentle yoga, meditation, mindfulness and deep breathing exercises. Free",
+      "tags": [],
+      "coords": {
+        "x": 0.4433999999999969,
+        "y": 0.27588888888888763
+      },
+      "lat": 41.4517,
+      "lng": -75.6066,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-healing-with-the-greenhouse-project/2026-12-22/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "lcl-10009970",
@@ -4234,6 +4891,32 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020915",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 7,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-23/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "dn-10062666",
       "title": "Hometown Farmers Market",
       "venue": "Hometown Farmers Market",
@@ -4257,6 +4940,38 @@
       "url": "https://discovernepa.com/event/hometown-farmers-market/2026-12-23/",
       "recurring": null,
       "source": "dn",
+      "audience": "community"
+    },
+    {
+      "id": "hm-115206",
+      "title": "Fresh Hot Homemade Manhattan Clam Chowder",
+      "venue": "Trinty Episcopal Church",
+      "town": "Carbondale",
+      "day": 7,
+      "start": "09:00",
+      "end": "16:00",
+      "category": "nightlife",
+      "price": "$5 – $9",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Homemade Fresh Hot Manhattan Clam Chowder – Soups still available frozen: Chicken Noodle, Italian Wedding, Split Pea, Cabbage Roll & Beef Barley. All Soups – Pints $5 & Quarts $9",
+      "tags": [
+        "Beef Barley Vegetable Soup",
+        "church",
+        "fundraiser",
+        "fundraising",
+        "soup"
+      ],
+      "coords": {
+        "x": 0.5494999999999948,
+        "y": 0.14000000000000445
+      },
+      "lat": 41.574,
+      "lng": -75.5005,
+      "url": "https://www.happeningsmagazinepa.com/event/fresh-hot-homemade-manhattan-clam-chowder/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -4337,6 +5052,33 @@
       "url": "https://lclshome.org/event/stories-with-cal-newbery-3/2026-12-23/",
       "recurring": null,
       "source": "lcl",
+      "audience": "community",
+      "cluster": "7-scranton"
+    },
+    {
+      "id": "ost-10006806",
+      "title": "December Storytime!",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 7,
+      "start": "10:30",
+      "end": "10:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Kids can join us in the Children’s Department every Wednesday at 10:30AM for storytime! Enjoy stories, songs, crafts, and more! No need to register; just stop in! For more information, please call 570-823-0156, ext 217. We hope to see you there!",
+      "tags": [],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/december-storytime-2/2026-12-23/",
+      "recurring": null,
+      "source": "ost",
       "audience": "community"
     },
     {
@@ -4470,7 +5212,8 @@
       "url": "https://discovernepa.com/event/christmas-lights-house/2026-12-23/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "7-scranton"
     },
     {
       "id": "dn-10071094",
@@ -4497,6 +5240,60 @@
       "recurring": null,
       "source": "dn",
       "audience": "community"
+    },
+    {
+      "id": "hm-10006659",
+      "title": "Vinyasa Yoga",
+      "venue": "The Greenhouse Project",
+      "town": "Scranton",
+      "day": 7,
+      "start": "17:30",
+      "end": "18:30",
+      "category": "community",
+      "price": "$10",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Join us for vinyasa yoga flow Wednesday nights 5:30 PM led by Heather Solimini. A $10 donation suggested and appreciated but more or less is good too. Bring your mat and wear layers. We will be outside weather permitting, under the trees in the grass: think sunscreen, sunglasses, water. Experience the power and healing",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/vinyasa-yoga-2/2026-12-23/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "7-scranton"
+    },
+    {
+      "id": "hm-10010240",
+      "title": "Vinyasa Yoga Flow with The Greenhouse Project",
+      "venue": "The Greenhouse Project",
+      "town": "Scranton",
+      "day": 7,
+      "start": "17:30",
+      "end": "18:30",
+      "category": "community",
+      "price": "$10",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Vinyasa Yoga Flow (In Person) Instructor: Heather Solimini Ongoing: Wednesdays 5:30 pm (at The Greenhouse Project, Scranton) Experience the power and healing of yoga in the good energy of the greenhouse. These in-person, small-group sessions are casual and uplifting. Join us for Vinyasa Yoga Flow Wednesday nights at 5:",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/vinyasa-yoga-flow-with-the-greenhouse-project/2026-12-23/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "7-scranton"
     },
     {
       "id": "wch-10168969",
@@ -4581,6 +5378,33 @@
       "recurring": null,
       "source": "dn",
       "audience": "community"
+    },
+    {
+      "id": "hm-10020916",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 8,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-24/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "8-wilkes-barre"
     },
     {
       "id": "lcl-10008854",
@@ -4822,6 +5646,86 @@
       "url": "https://lclshome.org/event/scrabble-group/2026-12-24/",
       "recurring": null,
       "source": "lcl",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10006890",
+      "title": "Yoga for Stress Relief",
+      "venue": "Nay Aug Park",
+      "town": "Scranton",
+      "day": 8,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "$2",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Traditional Home Health Care and The Greenhouse Project will be hosting Yoga for Healing with Mindy Hill every Thursday at 1pm. Start: 1pm Location: Nay Aug’s Schemelfenig Pavilion. Outdoors weather permitting. In the pavilion in case of rain. Bring a mat or a folding chair. Low level beginners slow flow yoga, meditati",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-stress-relief/2026-12-24/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "8-scranton"
+    },
+    {
+      "id": "hm-10007214",
+      "title": "Yoga for Stress Relief with The Greenhouse Project",
+      "venue": "Nay Aug Park",
+      "town": "Scranton",
+      "day": 8,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "$2",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Traditional Home Health Care and The Greenhouse Project will be hosting Yoga for Healing with Mindy Hill every Thursday at 1pm. Start: 1pm Location: Nay Aug’s Schemelfenig Pavilion. Outdoors weather permitting. In the pavilion in case of rain. Bring a mat or a folding chair. Low level beginners slow flow yoga, meditati",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-stress-relief-with-the-greenhouse-project/2026-12-24/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "8-scranton"
+    },
+    {
+      "id": "hm-10007873",
+      "title": "Yoga for Healing with The Greenhouse Project",
+      "venue": "The Throop Civic Center",
+      "town": "Throop",
+      "day": 8,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "Donations Welcome",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "January, February, & March Tuesdays @ 11:30-12:30 Thursdays @ 1:00-2:00 (In Person at The Throop Civic Center) Instructor Mindy Hill leads these twice-weekly gentle yoga classes, focused on healing in the body and mind. Enjoy the healing benefit of gentle yoga, meditation, mindfulness and deep breathing exercises. Free",
+      "tags": [],
+      "coords": {
+        "x": 0.4433999999999969,
+        "y": 0.27588888888888763
+      },
+      "lat": 41.4517,
+      "lng": -75.6066,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-healing-with-the-greenhouse-project/2026-12-24/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -5094,6 +5998,33 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020917",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 9,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-25/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "9-wilkes-barre"
+    },
+    {
       "id": "lcl-209620",
       "title": "Library Closed",
       "venue": "Taylor Community Library",
@@ -5200,7 +6131,8 @@
       "url": "https://discovernepa.com/event/49th-annual-christmas-together-dinner/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "9-wilkes-barre"
     },
     {
       "id": "dn-10068996",
@@ -5333,6 +6265,60 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020634",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 9,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2026-12-25/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "9-wilkes-barre"
+    },
+    {
+      "id": "hm-10020918",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 10,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-26/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "10-wilkes-barre"
+    },
+    {
       "id": "mary-http___uid_trumba_com_event_1376565800",
       "title": "Kwanzaa Begins",
       "venue": "Marywood University",
@@ -5386,6 +6372,33 @@
       "audience": "community"
     },
     {
+      "id": "ost-22088",
+      "title": "Book Shop BOGO",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 10,
+      "start": "08:30",
+      "end": "15:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Buy one book, CD or DVD and get one free in the Friends of the Osterhout Book Shop! Sale valid the last Saturday of each month. All Book Shop inventory included.",
+      "tags": [],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/book-shop-bogo-18/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "10-wilkes-barre"
+    },
+    {
       "id": "lcl-10008856",
       "title": "Library Closed",
       "venue": "Taylor Community Library",
@@ -5437,6 +6450,33 @@
       "source": "dn",
       "audience": "community",
       "cluster": "10-scranton"
+    },
+    {
+      "id": "ost-22103",
+      "title": "Block Party",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 10,
+      "start": "10:00",
+      "end": "14:00",
+      "category": "art",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Kids are invited to the Children’s Department on Saturday, December 26th, for a “block party!” Play and build with a variety of blocks and building materials! No need to register; just stop in any time from 10AM to 2PM. For more information, please call 570-823-0156, ext 217. We hope to see you there!",
+      "tags": [],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/block-party-4/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "10-wilkes-barre"
     },
     {
       "id": "dn-10068997",
@@ -5570,6 +6610,59 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020635",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 10,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2026-12-26/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "10-wilkes-barre"
+    },
+    {
+      "id": "hm-10020919",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 11,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-27/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "dn-551717",
       "title": "Rockettes with Martz Trailways",
       "venue": "Wyoming Valley Mall",
@@ -5595,6 +6688,38 @@
       "url": "https://discovernepa.com/event/rockettes-with-martz-trailways/",
       "recurring": null,
       "source": "dn",
+      "audience": "community"
+    },
+    {
+      "id": "hm-115380",
+      "title": "Cash Bingo",
+      "venue": "Trinty Episcopal Church",
+      "town": "Carbondale",
+      "day": 11,
+      "start": "13:00",
+      "end": "16:30",
+      "category": "community",
+      "price": "$25",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Grand Prize $1,000!! Join us – Sunday, December 27th and every 4th Sunday of the month. Doors open at 1:30pm & Games start at 2:30pm. Entry ticket is $25 and includes 10 regular $100 Bingo Games. Specials and Grand Prize boards are sold separately. 50/50, Doors Prize, Lottery Ticket Wheel Raffle & Snack Bar available. ",
+      "tags": [
+        "bingo",
+        "carbondale",
+        "cash",
+        "church",
+        "trinity"
+      ],
+      "coords": {
+        "x": 0.5494999999999948,
+        "y": 0.14000000000000445
+      },
+      "lat": 41.574,
+      "lng": -75.5005,
+      "url": "https://www.happeningsmagazinepa.com/event/cash-bingo-15/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -5833,6 +6958,32 @@
       "url": "https://discovernepa.com/event/saint-nicks-display/2026-12-27/",
       "recurring": null,
       "source": "dn",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020636",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 11,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2026-12-27/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -6133,6 +7284,32 @@
       "cluster": "12-scranton"
     },
     {
+      "id": "hm-10020920",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 13,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-29/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "lcl-10009984",
       "title": "Always in Stitches",
       "venue": "Abington Community Library",
@@ -6212,6 +7389,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "13-clarks summit"
+    },
+    {
+      "id": "hm-10007665",
+      "title": "Yoga for Healing with The Greenhouse Project",
+      "venue": "The Throop Civic Center",
+      "town": "Throop",
+      "day": 13,
+      "start": "11:30",
+      "end": "12:30",
+      "category": "community",
+      "price": "Donations Welcome",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "January, February, & March Tuesdays @ 11:30-12:30 Thursdays @ 1:00-2:00 (In Person at The Throop Civic Center) Instructor Mindy Hill leads these twice-weekly gentle yoga classes, focused on healing in the body and mind. Enjoy the healing benefit of gentle yoga, meditation, mindfulness and deep breathing exercises. Free",
+      "tags": [],
+      "coords": {
+        "x": 0.4433999999999969,
+        "y": 0.27588888888888763
+      },
+      "lat": 41.4517,
+      "lng": -75.6066,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-healing-with-the-greenhouse-project/2026-12-29/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "lcl-10009971",
@@ -6541,6 +7744,32 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020921",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 14,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-30/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "dn-10063003",
       "title": "Hometown Farmers Market",
       "venue": "Hometown Farmers Market",
@@ -6618,6 +7847,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "14-scranton"
+    },
+    {
+      "id": "ost-10006807",
+      "title": "December Storytime!",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 14,
+      "start": "10:30",
+      "end": "10:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Kids can join us in the Children’s Department every Wednesday at 10:30AM for storytime! Enjoy stories, songs, crafts, and more! No need to register; just stop in! For more information, please call 570-823-0156, ext 217. We hope to see you there!",
+      "tags": [],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/december-storytime-2/2026-12-30/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community"
     },
     {
       "id": "lcl-10012874",
@@ -6807,6 +8062,60 @@
       "audience": "community"
     },
     {
+      "id": "hm-10006660",
+      "title": "Vinyasa Yoga",
+      "venue": "The Greenhouse Project",
+      "town": "Scranton",
+      "day": 14,
+      "start": "17:30",
+      "end": "18:30",
+      "category": "community",
+      "price": "$10",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Join us for vinyasa yoga flow Wednesday nights 5:30 PM led by Heather Solimini. A $10 donation suggested and appreciated but more or less is good too. Bring your mat and wear layers. We will be outside weather permitting, under the trees in the grass: think sunscreen, sunglasses, water. Experience the power and healing",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/vinyasa-yoga-2/2026-12-30/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "14-scranton"
+    },
+    {
+      "id": "hm-10010241",
+      "title": "Vinyasa Yoga Flow with The Greenhouse Project",
+      "venue": "The Greenhouse Project",
+      "town": "Scranton",
+      "day": 14,
+      "start": "17:30",
+      "end": "18:30",
+      "category": "community",
+      "price": "$10",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Vinyasa Yoga Flow (In Person) Instructor: Heather Solimini Ongoing: Wednesdays 5:30 pm (at The Greenhouse Project, Scranton) Experience the power and healing of yoga in the good energy of the greenhouse. These in-person, small-group sessions are casual and uplifting. Join us for Vinyasa Yoga Flow Wednesday nights at 5:",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/vinyasa-yoga-flow-with-the-greenhouse-project/2026-12-30/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "14-scranton"
+    },
+    {
       "id": "wch-10168970",
       "title": "Zumba",
       "venue": "TBA",
@@ -6917,6 +8226,33 @@
       "recurring": null,
       "source": "dn",
       "audience": "community"
+    },
+    {
+      "id": "hm-10020922",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 15,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2026-12-31/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "15-wilkes-barre"
     },
     {
       "id": "empl-30193",
@@ -7054,6 +8390,86 @@
       "audience": "community"
     },
     {
+      "id": "hm-10006891",
+      "title": "Yoga for Stress Relief",
+      "venue": "Nay Aug Park",
+      "town": "Scranton",
+      "day": 15,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "$2",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Traditional Home Health Care and The Greenhouse Project will be hosting Yoga for Healing with Mindy Hill every Thursday at 1pm. Start: 1pm Location: Nay Aug’s Schemelfenig Pavilion. Outdoors weather permitting. In the pavilion in case of rain. Bring a mat or a folding chair. Low level beginners slow flow yoga, meditati",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-stress-relief/2026-12-31/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "15-scranton"
+    },
+    {
+      "id": "hm-10007215",
+      "title": "Yoga for Stress Relief with The Greenhouse Project",
+      "venue": "Nay Aug Park",
+      "town": "Scranton",
+      "day": 15,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "$2",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Traditional Home Health Care and The Greenhouse Project will be hosting Yoga for Healing with Mindy Hill every Thursday at 1pm. Start: 1pm Location: Nay Aug’s Schemelfenig Pavilion. Outdoors weather permitting. In the pavilion in case of rain. Bring a mat or a folding chair. Low level beginners slow flow yoga, meditati",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-stress-relief-with-the-greenhouse-project/2026-12-31/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "15-scranton"
+    },
+    {
+      "id": "hm-10007874",
+      "title": "Yoga for Healing with The Greenhouse Project",
+      "venue": "The Throop Civic Center",
+      "town": "Throop",
+      "day": 15,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "Donations Welcome",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "January, February, & March Tuesdays @ 11:30-12:30 Thursdays @ 1:00-2:00 (In Person at The Throop Civic Center) Instructor Mindy Hill leads these twice-weekly gentle yoga classes, focused on healing in the body and mind. Enjoy the healing benefit of gentle yoga, meditation, mindfulness and deep breathing exercises. Free",
+      "tags": [],
+      "coords": {
+        "x": 0.4433999999999969,
+        "y": 0.27588888888888763
+      },
+      "lat": 41.4517,
+      "lng": -75.6066,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-healing-with-the-greenhouse-project/2026-12-31/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "dn-10063007",
       "title": "Carbondale Farmers Market",
       "venue": "Carbondale Farmers Market",
@@ -7182,7 +8598,8 @@
       "url": "https://discovernepa.com/event/free-tai-chi/2026-12-31/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "15-wilkes-barre"
     },
     {
       "id": "dn-10069588",
@@ -7292,7 +8709,8 @@
       "url": "https://discovernepa.com/event/free-zen-meditation/2026-12-31/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "15-wilkes-barre"
     },
     {
       "id": "lcl-10009945",
@@ -7318,6 +8736,32 @@
       "url": "https://lclshome.org/event/families-helping-families/2026-12-31/",
       "recurring": null,
       "source": "lcl",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020923",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 16,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-01/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -7564,6 +9008,59 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020637",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 16,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-01/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020924",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 17,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-02/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "17-wilkes-barre"
+    },
+    {
       "id": "dn-10063151",
       "title": "Monroe Farmers Market",
       "venue": "Courthouse Square – Stroudsburg",
@@ -7588,6 +9085,33 @@
       "recurring": null,
       "source": "dn",
       "audience": "community"
+    },
+    {
+      "id": "hm-10020426",
+      "title": "Monthly Young Writers Storytelling Workshop",
+      "venue": "Circle Centre for the Arts",
+      "town": "Wilkes-Barre",
+      "day": 17,
+      "start": "09:30",
+      "end": "11:30",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "The storytelling group meets the first Saturday of every month at the Circle Centre for the Arts (130 Rear South Franklin Street, Wilkes-Barre PA) from 9:30am-11:30am. FREE and open to students Grades K-12.",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/monthly-young-writers-storytelling-workshop/2027-01-02/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "17-wilkes-barre"
     },
     {
       "id": "dn-10063153",
@@ -7665,6 +9189,59 @@
       "url": "https://discovernepa.com/event/christmas-lights-house/2027-01-02/",
       "recurring": null,
       "source": "dn",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020638",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 17,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-02/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "17-wilkes-barre"
+    },
+    {
+      "id": "hm-10020925",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 18,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-03/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -7799,6 +9376,32 @@
       "source": "dn",
       "audience": "community",
       "cluster": "18-scranton"
+    },
+    {
+      "id": "hm-10020639",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 18,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-03/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "mary-http___uid_trumba_com_event_1376844153",
@@ -8040,6 +9643,32 @@
       "cluster": "19-scranton"
     },
     {
+      "id": "hm-10020926",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 20,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-05/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "lcl-215239",
       "title": "Take And Make Spice Kit",
       "venue": "Albright Memorial Library, Circulation Department",
@@ -8118,6 +9747,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "20-scranton"
+    },
+    {
+      "id": "hm-10007666",
+      "title": "Yoga for Healing with The Greenhouse Project",
+      "venue": "The Throop Civic Center",
+      "town": "Throop",
+      "day": 20,
+      "start": "11:30",
+      "end": "12:30",
+      "category": "community",
+      "price": "Donations Welcome",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "January, February, & March Tuesdays @ 11:30-12:30 Thursdays @ 1:00-2:00 (In Person at The Throop Civic Center) Instructor Mindy Hill leads these twice-weekly gentle yoga classes, focused on healing in the body and mind. Enjoy the healing benefit of gentle yoga, meditation, mindfulness and deep breathing exercises. Free",
+      "tags": [],
+      "coords": {
+        "x": 0.4433999999999969,
+        "y": 0.27588888888888763
+      },
+      "lat": 41.4517,
+      "lng": -75.6066,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-healing-with-the-greenhouse-project/2027-01-05/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "lcl-10012671",
@@ -8422,6 +10077,32 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020927",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 21,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-06/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "mary-http___uid_trumba_com_event_1376860726",
       "title": "Epiphany",
       "venue": "Marywood University",
@@ -8661,6 +10342,60 @@
       "cluster": "21-scranton"
     },
     {
+      "id": "hm-10006661",
+      "title": "Vinyasa Yoga",
+      "venue": "The Greenhouse Project",
+      "town": "Scranton",
+      "day": 21,
+      "start": "17:30",
+      "end": "18:30",
+      "category": "community",
+      "price": "$10",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Join us for vinyasa yoga flow Wednesday nights 5:30 PM led by Heather Solimini. A $10 donation suggested and appreciated but more or less is good too. Bring your mat and wear layers. We will be outside weather permitting, under the trees in the grass: think sunscreen, sunglasses, water. Experience the power and healing",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/vinyasa-yoga-2/2027-01-06/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "21-scranton"
+    },
+    {
+      "id": "hm-10010242",
+      "title": "Vinyasa Yoga Flow with The Greenhouse Project",
+      "venue": "The Greenhouse Project",
+      "town": "Scranton",
+      "day": 21,
+      "start": "17:30",
+      "end": "18:30",
+      "category": "community",
+      "price": "$10",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Vinyasa Yoga Flow (In Person) Instructor: Heather Solimini Ongoing: Wednesdays 5:30 pm (at The Greenhouse Project, Scranton) Experience the power and healing of yoga in the good energy of the greenhouse. These in-person, small-group sessions are casual and uplifting. Join us for Vinyasa Yoga Flow Wednesday nights at 5:",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/vinyasa-yoga-flow-with-the-greenhouse-project/2027-01-06/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "21-scranton"
+    },
+    {
       "id": "wch-10168971",
       "title": "Zumba",
       "venue": "TBA",
@@ -8799,6 +10534,33 @@
       "cluster": "21-scranton"
     },
     {
+      "id": "hm-10020928",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 22,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-07/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "22-wilkes-barre"
+    },
+    {
       "id": "mary-http___uid_trumba_com_event_1376860727",
       "title": "Orthodox Christmas Day",
       "venue": "Marywood University",
@@ -8931,6 +10693,86 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "22-clarks summit"
+    },
+    {
+      "id": "hm-10006892",
+      "title": "Yoga for Stress Relief",
+      "venue": "Nay Aug Park",
+      "town": "Scranton",
+      "day": 22,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "$2",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Traditional Home Health Care and The Greenhouse Project will be hosting Yoga for Healing with Mindy Hill every Thursday at 1pm. Start: 1pm Location: Nay Aug’s Schemelfenig Pavilion. Outdoors weather permitting. In the pavilion in case of rain. Bring a mat or a folding chair. Low level beginners slow flow yoga, meditati",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-stress-relief/2027-01-07/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "22-scranton"
+    },
+    {
+      "id": "hm-10007216",
+      "title": "Yoga for Stress Relief with The Greenhouse Project",
+      "venue": "Nay Aug Park",
+      "town": "Scranton",
+      "day": 22,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "$2",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Traditional Home Health Care and The Greenhouse Project will be hosting Yoga for Healing with Mindy Hill every Thursday at 1pm. Start: 1pm Location: Nay Aug’s Schemelfenig Pavilion. Outdoors weather permitting. In the pavilion in case of rain. Bring a mat or a folding chair. Low level beginners slow flow yoga, meditati",
+      "tags": [],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-stress-relief-with-the-greenhouse-project/2027-01-07/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "22-scranton"
+    },
+    {
+      "id": "hm-10007875",
+      "title": "Yoga for Healing with The Greenhouse Project",
+      "venue": "The Throop Civic Center",
+      "town": "Throop",
+      "day": 22,
+      "start": "13:00",
+      "end": "14:00",
+      "category": "community",
+      "price": "Donations Welcome",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "January, February, & March Tuesdays @ 11:30-12:30 Thursdays @ 1:00-2:00 (In Person at The Throop Civic Center) Instructor Mindy Hill leads these twice-weekly gentle yoga classes, focused on healing in the body and mind. Enjoy the healing benefit of gentle yoga, meditation, mindfulness and deep breathing exercises. Free",
+      "tags": [],
+      "coords": {
+        "x": 0.4433999999999969,
+        "y": 0.27588888888888763
+      },
+      "lat": 41.4517,
+      "lng": -75.6066,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-healing-with-the-greenhouse-project/2027-01-07/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "dn-10063331",
@@ -9088,7 +10930,8 @@
       "url": "https://discovernepa.com/event/free-tai-chi/2027-01-07/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "22-wilkes-barre"
     },
     {
       "id": "lcl-10011590",
@@ -9204,6 +11047,36 @@
       "audience": "community"
     },
     {
+      "id": "ost-22095",
+      "title": "Franklin Street Sleuths",
+      "venue": "Osterhout Free Library – North Branch",
+      "town": "Wilkes-Barre",
+      "day": 22,
+      "start": "18:30",
+      "end": "19:30",
+      "category": "nightlife",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Join the Franklin Street Sleuths for our monthly mystery book discussion! This month, we will be discussing Who Killed Ivy Lane? by Michael Banas. This meeting will be held at the Osterhout Free Library North Branch on 28 Oliver Street, Wilkes-Barre. For more information, please call the Information Services Department",
+      "tags": [
+        "book club",
+        "book discussion"
+      ],
+      "coords": {
+        "x": 0.20556419999999775,
+        "y": 0.4912116666666704
+      },
+      "lat": 41.2579095,
+      "lng": -75.8444358,
+      "url": "https://osterhout.info/event/franklin-street-sleuths-34/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "22-wilkes-barre"
+    },
+    {
       "id": "dn-10063348",
       "title": "Free Zen Meditation",
       "venue": "Gather Community Space",
@@ -9227,7 +11100,8 @@
       "url": "https://discovernepa.com/event/free-zen-meditation/2027-01-07/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "22-wilkes-barre"
     },
     {
       "id": "dn-565823",
@@ -9281,6 +11155,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "22-clarks summit"
+    },
+    {
+      "id": "hm-10020929",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 23,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-08/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "key-https___www_keystone_edu__post_type_tribe_events__038_p_325737",
@@ -9466,6 +11366,58 @@
       "source": "dn",
       "audience": "community",
       "cluster": "23-scranton"
+    },
+    {
+      "id": "hm-10020640",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 23,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-08/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020930",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 24,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-09/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "dn-10063327",
@@ -9654,6 +11606,58 @@
       "cluster": "24-scranton"
     },
     {
+      "id": "hm-10020641",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 24,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-09/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020931",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 25,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-10/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "mary-http___uid_trumba_com_event_1376860728",
       "title": "Spring Orientation",
       "venue": "Marywood University",
@@ -9758,6 +11762,32 @@
       "url": "https://lclshome.org/event/teen-led-chess-club/",
       "recurring": null,
       "source": "lcl",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020642",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 25,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-10/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -9867,6 +11897,32 @@
       "audience": "college"
     },
     {
+      "id": "empl-30815",
+      "title": "Preschool Storytime",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 26,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/preschool-storytime-22/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-217190",
       "title": "Toddlers on the Move",
       "venue": "Nancy Kay Holmes Branch Library",
@@ -9892,6 +11948,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "26-scranton"
+    },
+    {
+      "id": "empl-30780",
+      "title": "Lapsit",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 26,
+      "start": "11:00",
+      "end": "11:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-2. Siblings welcome. Books, songs, & activities. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/lapsit-18/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
     },
     {
       "id": "lcl-10011536",
@@ -10083,6 +12165,58 @@
       "cluster": "26-scranton"
     },
     {
+      "id": "hm-10020932",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 27,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-12/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
+      "id": "empl-30805",
+      "title": "Lapsit @Smithfields",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 27,
+      "start": "09:30",
+      "end": "10:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-2. Siblings welcome. Books, songs, & activities. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/lapsit-smithfields-11/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-10011545",
       "title": "Always in Stitches",
       "venue": "Abington Community Library",
@@ -10137,6 +12271,59 @@
       "cluster": "27-scranton"
     },
     {
+      "id": "empl-30827",
+      "title": "Preschool Storytime",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 27,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/preschool-storytime-27/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community",
+      "cluster": "27-stroudsburg"
+    },
+    {
+      "id": "empl-30841",
+      "title": "Preschool Storytime @Smithfields",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 27,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/preschool-storytime-smithfields-12/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-10012683",
       "title": "Stories with Cal & Newbery",
       "venue": "Lackawanna County Children’s Library",
@@ -10162,6 +12349,59 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "27-scranton"
+    },
+    {
+      "id": "empl-30791",
+      "title": "Lapsit",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 27,
+      "start": "11:00",
+      "end": "11:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-2. Siblings welcome. Books, songs, & activities. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/lapsit-22/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community",
+      "cluster": "27-stroudsburg"
+    },
+    {
+      "id": "hm-10007667",
+      "title": "Yoga for Healing with The Greenhouse Project",
+      "venue": "The Throop Civic Center",
+      "town": "Throop",
+      "day": 27,
+      "start": "11:30",
+      "end": "12:30",
+      "category": "community",
+      "price": "Donations Welcome",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "January, February, & March Tuesdays @ 11:30-12:30 Thursdays @ 1:00-2:00 (In Person at The Throop Civic Center) Instructor Mindy Hill leads these twice-weekly gentle yoga classes, focused on healing in the body and mind. Enjoy the healing benefit of gentle yoga, meditation, mindfulness and deep breathing exercises. Free",
+      "tags": [],
+      "coords": {
+        "x": 0.4433999999999969,
+        "y": 0.27588888888888763
+      },
+      "lat": 41.4517,
+      "lng": -75.6066,
+      "url": "https://www.happeningsmagazinepa.com/event/yoga-for-healing-with-the-greenhouse-project/2027-01-12/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "lcl-10012674",
@@ -10297,6 +12537,33 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "27-clarks summit"
+    },
+    {
+      "id": "empl-30730",
+      "title": "Teen D&D: The World of 33 Suns (grades 6-12)",
+      "venue": "TBA",
+      "town": "Stroudsburg",
+      "day": 27,
+      "start": "17:30",
+      "end": "19:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Teen D&D: The World of 33 Suns (grades 6-12) Tuesday, January 12, 5:30-7:00pm. Fight evil, find portals as DM Sunny guides you through The World of 33 Suns! New and experienced players welcome. Registration begins Monday, Jan. 4. Call Youth Services at 570-421-0800 x 305",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/teen-dd-the-world-of-33-suns-grades-6-12-5/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community",
+      "cluster": "27-stroudsburg"
     },
     {
       "id": "lcl-214936",
@@ -10437,6 +12704,33 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "27-clarks summit"
+    },
+    {
+      "id": "hm-10020933",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 28,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-13/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "28-wilkes-barre"
     },
     {
       "id": "dn-10063637",
@@ -10656,6 +12950,36 @@
       "cluster": "28-scranton"
     },
     {
+      "id": "ost-22042",
+      "title": "Little Jars of Joy",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 28,
+      "start": "17:00",
+      "end": "19:00",
+      "category": "art",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Decorate your own jar to collect happy memories, joyful moments and little victories throughout the year. A simple way to practice gratitude, celebrate the good and create a year worth remembering!",
+      "tags": [
+        "Crafting",
+        "Mental Health"
+      ],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/little-jars-of-joy/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community",
+      "cluster": "28-wilkes-barre"
+    },
+    {
       "id": "wch-10168972",
       "title": "Zumba",
       "venue": "TBA",
@@ -10713,7 +13037,8 @@
       "url": "https://news.wilkes.edu/event/sit-stitch-at-sordoni-art-gallery-4/",
       "recurring": null,
       "source": "wilk",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "28-wilkes-barre"
     },
     {
       "id": "lcl-216229",
@@ -10875,6 +13200,33 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "28-clarks summit"
+    },
+    {
+      "id": "hm-10020934",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 29,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-14/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "29-wilkes-barre"
     },
     {
       "id": "mary-http___uid_trumba_com_event_1376860731",
@@ -11424,6 +13776,33 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020935",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 30,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-15/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "30-wilkes-barre"
+    },
+    {
       "id": "key-https___www_keystone_edu__post_type_tribe_events__038_p_325743",
       "title": "All Spring Attendance Due",
       "venue": "Keystone College",
@@ -11663,6 +14042,60 @@
       "url": "https://discovernepa.com/event/candlelit-90s/",
       "recurring": null,
       "source": "dn",
+      "audience": "community",
+      "cluster": "30-wilkes-barre"
+    },
+    {
+      "id": "hm-10020643",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 30,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-15/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "30-wilkes-barre"
+    },
+    {
+      "id": "hm-10020936",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 31,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-16/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -11773,6 +14206,35 @@
       "cluster": "31-scranton"
     },
     {
+      "id": "hm-115478",
+      "title": "ShiverFest 2027 Extreme Kayak & Canoe Paddle",
+      "venue": "Parker Street Landing",
+      "town": "Scranton",
+      "day": 31,
+      "start": "11:30",
+      "end": "13:00",
+      "category": "outdoor",
+      "price": "$10 – $30",
+      "indoor": false,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Begin celebrating the Lackawanna River Conservation Association’s (LRCA’s) 40th anniversary with this non-competitive Extreme Kayak & Canoe Paddle where only the toughest of the tough dare paddle the river. It will be held Saturday, January 16, 2027, river conditions permitting. Paddlers will travel approximately 2.7 m",
+      "tags": [
+        "kayak/canoe"
+      ],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/shiverfest-2027-extreme-kayak-canoe-paddle/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "31-scranton"
+    },
+    {
       "id": "dn-569408",
       "title": "Shiverfest",
       "venue": "Parker Street Landing",
@@ -11798,6 +14260,35 @@
       "url": "https://discovernepa.com/event/shiverfest/",
       "recurring": null,
       "source": "dn",
+      "audience": "community",
+      "cluster": "31-scranton"
+    },
+    {
+      "id": "hm-115483",
+      "title": "ShiverFest 2027 Thaw Party",
+      "venue": "groove brewing",
+      "town": "Scranton",
+      "day": 31,
+      "start": "13:00",
+      "end": "16:00",
+      "category": "art",
+      "price": "$10 – $25",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Help kick off the Lackawanna River Conservation Association’s 40th Anniversary year with ShiverFest 2027! Admission to the Thaw Party includes food, live music by James Barrett, cash bar (ID required), raffle baskets, and camaraderie. Join us for a friendly gathering of the brave paddlers and the family and friends who",
+      "tags": [
+        "fundraiser"
+      ],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/shiverfest-2027-thaw-party/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community",
       "cluster": "31-scranton"
     },
@@ -11857,6 +14348,58 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020644",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 31,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-16/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020937",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 32,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-17/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "lcl-10012861",
       "title": "LEGO Club",
       "venue": "Lackawanna County Children’s Library",
@@ -11908,6 +14451,32 @@
       "url": "https://discovernepa.com/event/wilkes-barre-scranton-penguins-vs-toronto-marlies/",
       "recurring": null,
       "source": "dn",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020645",
+      "title": "Little Theatre of Wilkes Barre presents: A Chorus Line",
+      "venue": "Little Theatre of Wilkes-Barre",
+      "town": "Wilkes-Barre",
+      "day": 32,
+      "start": "19:30",
+      "end": "15:00",
+      "category": "performance",
+      "price": "$27.50",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Step into the spotlight with A Chorus Line — a groundbreaking musical that takes you behind the scenes of a Broadway audition. With music by Marvin Hamlisch and lyrics by Edward Kleban, this iconic show follows 17 dancers as they bare their souls for a chance at a life-changing role. A powerful tribute to the passion, ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/little-theatre-of-wilkes-barre-presents-a-chorus-line/2027-01-17/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -12012,6 +14581,32 @@
       "url": "https://lclshome.org/event/caring-hands/2027-01-18/",
       "recurring": null,
       "source": "lcl",
+      "audience": "community"
+    },
+    {
+      "id": "hm-10020938",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 34,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-19/",
+      "recurring": null,
+      "source": "hm",
       "audience": "community"
     },
     {
@@ -12122,6 +14717,32 @@
       "audience": "college"
     },
     {
+      "id": "empl-30807",
+      "title": "Lapsit @Smithfields",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 34,
+      "start": "09:30",
+      "end": "10:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-2. Siblings welcome. Books, songs, & activities. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/lapsit-smithfields-12/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-10011546",
       "title": "Always in Stitches",
       "venue": "Abington Community Library",
@@ -12149,6 +14770,59 @@
       "cluster": "34-clarks summit"
     },
     {
+      "id": "empl-30829",
+      "title": "Preschool Storytime",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 34,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/preschool-storytime-28/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community",
+      "cluster": "34-stroudsburg"
+    },
+    {
+      "id": "empl-30843",
+      "title": "Preschool Storytime @Smithfields",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 34,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/preschool-storytime-smithfields-13/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-10012687",
       "title": "Stories with Cal & Newbery",
       "venue": "Lackawanna County Children’s Library",
@@ -12174,6 +14848,33 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "34-scranton"
+    },
+    {
+      "id": "empl-30793",
+      "title": "Lapsit",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 34,
+      "start": "11:00",
+      "end": "11:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-2. Siblings welcome. Books, songs, & activities. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/lapsit-23/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community",
+      "cluster": "34-stroudsburg"
     },
     {
       "id": "lcl-10012677",
@@ -12337,6 +15038,33 @@
       "cluster": "34-clarks summit"
     },
     {
+      "id": "empl-30735",
+      "title": "Teen D&D: Dungeonmaster Training (grades 9-12)",
+      "venue": "TBA",
+      "town": "Stroudsburg",
+      "day": 34,
+      "start": "17:30",
+      "end": "19:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Teen D&D: Dungeonmaster Training (grades 9-12) Tuesday, January 19, 5:30-7:00pm. Have you been playing tabletop RPGs a while and want to move to the next level? Sunny will help you learn how to lead your own D&D session. Registration begins Monday, Jan. 4. Call Youth Services at 570-421-0800 x 305",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/teen-dd-dungeonmaster-training-grades-9-12-2/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community",
+      "cluster": "34-stroudsburg"
+    },
+    {
       "id": "lcl-215372",
       "title": "Knot Another Stitch Group",
       "venue": "Albright Memorial Library, Director’s Office",
@@ -12423,6 +15151,32 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020939",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 35,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-20/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "mary-http___uid_trumba_com_event_1417651375",
       "title": "Drop courses & receive 75% refund/cancellation of tuition and course fees.",
       "venue": "Marywood University",
@@ -12501,6 +15255,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "35-clarks summit"
+    },
+    {
+      "id": "empl-30762",
+      "title": "Winter Crafts @Smithfields",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 35,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "art",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-5. Make a variety of crafts. Registration begins Monday, January 4. 570-223-1881.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/winter-crafts-smithfields/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
     },
     {
       "id": "lcl-10012688",
@@ -12690,6 +15470,35 @@
       "cluster": "35-clarks summit"
     },
     {
+      "id": "ost-22044",
+      "title": "Bookish Banter – Teen Book Club",
+      "venue": "Osterhout Free Library – Central Branch",
+      "town": "Wilkes-Barre",
+      "day": 35,
+      "start": "17:00",
+      "end": "18:30",
+      "category": "nightlife",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Bookish Banter, a fun and relaxed book club where you can talk about whatever you’re into – books, movies, games or TV shows. No assigned reading, no pressure, just great conversation and shared interests!",
+      "tags": [
+        "snacks and refreshments served",
+        "teen book club"
+      ],
+      "coords": {
+        "x": 0.16452110000000175,
+        "y": 0.504337222222222
+      },
+      "lat": 41.2460965,
+      "lng": -75.8854789,
+      "url": "https://osterhout.info/event/bookish-banter-teen-book-club-20/",
+      "recurring": null,
+      "source": "ost",
+      "audience": "community"
+    },
+    {
       "id": "wch-10168973",
       "title": "Zumba",
       "venue": "TBA",
@@ -12801,6 +15610,33 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "35-scranton"
+    },
+    {
+      "id": "hm-10020940",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 36,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-21/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "36-wilkes-barre"
     },
     {
       "id": "mary-http___uid_trumba_com_event_1376860735",
@@ -13069,6 +15905,32 @@
       "cluster": "36-clarks summit"
     },
     {
+      "id": "empl-30770",
+      "title": "LEGO Club @Smithfields",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 36,
+      "start": "16:00",
+      "end": "17:30",
+      "category": "nightlife",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Grades K-5. Build with LEGO’s at your own pace. All materials provided. Please do not bring your own LEGO’s or minifigures. Registration begins Monday, Jan 4. 570-223-1881.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/lego-club-smithfields-2/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-216693",
       "title": "Tidbits & Trivia",
       "venue": "Nancy Kay Holmes Branch Library",
@@ -13173,7 +16035,8 @@
       "url": "https://discovernepa.com/event/free-tai-chi/2027-01-21/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "36-wilkes-barre"
     },
     {
       "id": "lcl-10011587",
@@ -13285,7 +16148,8 @@
       "url": "https://discovernepa.com/event/free-zen-meditation/2027-01-21/",
       "recurring": null,
       "source": "dn",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "36-wilkes-barre"
     },
     {
       "id": "lcl-10011570",
@@ -13313,6 +16177,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "36-clarks summit"
+    },
+    {
+      "id": "hm-10020941",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 37,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-22/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
     },
     {
       "id": "lcl-217769",
@@ -13503,6 +16393,38 @@
       "cluster": "37-clarks summit"
     },
     {
+      "id": "hm-114689",
+      "title": "Urinetown the Musical – an SCC Youth Theatre Program Production",
+      "venue": "Scranton Cultural Center at the Masonic Temple",
+      "town": "Scranton",
+      "day": 37,
+      "start": "19:00",
+      "end": "21:30",
+      "category": "performance",
+      "price": "$8 – $12",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "The SCC Youth Theatre Program’s production of Urinetown the Musical Featuring Young Performers in Grades 9-12! January 22, 7:00 PM January 23, 7:00 PM January 24, 2:00 PM Scranton Cultural Center at the Masonic Temple Weinberg Theatre | First Floor Reserved Seating $8 in Advance, $12 Day of Show Supported by The Schwar",
+      "tags": [
+        "family-friendly",
+        "musical",
+        "scranton",
+        "theatre"
+      ],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/urinetown-the-musical-an-scc-youth-theatre-program-production/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "37-scranton"
+    },
+    {
       "id": "scc-1731",
       "title": "SCC Youth Theatre Program presents “Urinetown”",
       "venue": "Harry and Jeanette Weinberg Theatre",
@@ -13558,6 +16480,32 @@
       "audience": "community"
     },
     {
+      "id": "hm-10020942",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 38,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-23/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
       "id": "dn-10063998",
       "title": "Monroe Farmers Market",
       "venue": "Courthouse Square – Stroudsburg",
@@ -13582,6 +16530,38 @@
       "recurring": null,
       "source": "dn",
       "audience": "community"
+    },
+    {
+      "id": "hm-10024076",
+      "title": "Urinetown the Musical – an SCC Youth Theatre Program Production",
+      "venue": "Scranton Cultural Center at the Masonic Temple",
+      "town": "Scranton",
+      "day": 38,
+      "start": "08:00",
+      "end": "17:00",
+      "category": "performance",
+      "price": "$8 – $12",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "The SCC Youth Theatre Program’s production of Urinetown the Musical Featuring Young Performers in Grades 9-12! January 22, 7:00 PM January 23, 7:00 PM January 24, 2:00 PM Scranton Cultural Center at the Masonic Temple Weinberg Theatre | First Floor Reserved Seating $8 in Advance, $12 Day of Show Supported by The Schwar",
+      "tags": [
+        "family-friendly",
+        "musical",
+        "scranton",
+        "theatre"
+      ],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/urinetown-the-musical-an-scc-youth-theatre-program-production-2/2027-01-23/1/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "38-scranton"
     },
     {
       "id": "dn-10064000",
@@ -13745,6 +16725,96 @@
       "cluster": "38-scranton"
     },
     {
+      "id": "hm-10024077",
+      "title": "Urinetown the Musical – an SCC Youth Theatre Program Production",
+      "venue": "Scranton Cultural Center at the Masonic Temple",
+      "town": "Scranton",
+      "day": 38,
+      "start": "19:00",
+      "end": "21:30",
+      "category": "performance",
+      "price": "$8 – $12",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "The SCC Youth Theatre Program’s production of Urinetown the Musical Featuring Young Performers in Grades 9-12! January 22, 7:00 PM January 23, 7:00 PM January 24, 2:00 PM Scranton Cultural Center at the Masonic Temple Weinberg Theatre | First Floor Reserved Seating $8 in Advance, $12 Day of Show Supported by The Schwar",
+      "tags": [
+        "family-friendly",
+        "musical",
+        "scranton",
+        "theatre"
+      ],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/urinetown-the-musical-an-scc-youth-theatre-program-production-2/2027-01-23/2/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "38-scranton"
+    },
+    {
+      "id": "hm-10020943",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 39,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-24/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
+      "id": "hm-114700",
+      "title": "Urinetown the Musical – an SCC Youth Theatre Program Production",
+      "venue": "Scranton Cultural Center at the Masonic Temple",
+      "town": "Scranton",
+      "day": 39,
+      "start": "14:00",
+      "end": "16:30",
+      "category": "performance",
+      "price": "$8 – $12",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "The SCC Youth Theatre Program’s production of Urinetown the Musical Featuring Young Performers in Grades 9-12! January 22, 7:00 PM January 23, 7:00 PM January 24, 2:00 PM Scranton Cultural Center at the Masonic Temple Weinberg Theatre | First Floor Reserved Seating $8 in Advance, $12 Day of Show Supported by The Schwar",
+      "tags": [
+        "family-friendly",
+        "musical",
+        "scranton",
+        "theatre"
+      ],
+      "coords": {
+        "x": 0.38759999999999195,
+        "y": 0.3233333333333357
+      },
+      "lat": 41.409,
+      "lng": -75.6624,
+      "url": "https://www.happeningsmagazinepa.com/event/urinetown-the-musical-an-scc-youth-theatre-program-production-3/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community",
+      "cluster": "39-scranton"
+    },
+    {
       "id": "lcl-215842",
       "title": "Movie: The Cutting Edge",
       "venue": "Albright Memorial Library, Henkelman Room",
@@ -13768,7 +16838,8 @@
       "url": "https://lclshome.org/event/movie-the-cutting-edge/",
       "recurring": null,
       "source": "lcl",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "39-scranton"
     },
     {
       "id": "lcl-10012862",
@@ -13794,7 +16865,8 @@
       "url": "https://lclshome.org/event/lego-club-4/2027-01-24/",
       "recurring": null,
       "source": "lcl",
-      "audience": "community"
+      "audience": "community",
+      "cluster": "39-scranton"
     },
     {
       "id": "dn-534490",
@@ -13852,6 +16924,32 @@
       "cluster": "40-clarks summit"
     },
     {
+      "id": "empl-30819",
+      "title": "Preschool Storytime",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 40,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/preschool-storytime-23/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-217194",
       "title": "Toddlers on the Move",
       "venue": "Nancy Kay Holmes Branch Library",
@@ -13877,6 +16975,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "40-scranton"
+    },
+    {
+      "id": "empl-30782",
+      "title": "Lapsit",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 40,
+      "start": "11:00",
+      "end": "11:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-2. Siblings welcome. Books, songs, & activities. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/lapsi/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
     },
     {
       "id": "lcl-10011538",
@@ -14014,6 +17138,58 @@
       "cluster": "40-scranton"
     },
     {
+      "id": "hm-10020944",
+      "title": "Why Am I Sad by Dana Stirling | Formal/Informal: Innovations in Portraiture",
+      "venue": "SordoniArtGallery",
+      "town": "Wilkes-Barre",
+      "day": 41,
+      "start": "00:00",
+      "end": "23:59",
+      "category": "community",
+      "price": "Free",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Why Am I Sad by Dana Stirling explores mental health and depression through still life photography. An estimated 280 million people worldwide live with depression; this exhibition shares the personal narrative of one of them—Dana Stirling. As a child of immigrants, she grew up navigating dual identities, often feeling ",
+      "tags": [],
+      "coords": {
+        "x": 0.16870000000000118,
+        "y": 0.5045555555555568
+      },
+      "lat": 41.2459,
+      "lng": -75.8813,
+      "url": "https://www.happeningsmagazinepa.com/event/why-am-i-sad-by-dana-stirling-formal-informal-innovations-in-portraiture/2027-01-26/",
+      "recurring": null,
+      "source": "hm",
+      "audience": "community"
+    },
+    {
+      "id": "empl-30809",
+      "title": "Lapsit @Smithfields",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 41,
+      "start": "09:30",
+      "end": "10:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-2. Siblings welcome. Books, songs, & activities. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/lapsit-smithfields-13/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-10011547",
       "title": "Always in Stitches",
       "venue": "Abington Community Library",
@@ -14041,6 +17217,58 @@
       "cluster": "41-clarks summit"
     },
     {
+      "id": "empl-30831",
+      "title": "Preschool Storytime",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 41,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/preschool-storytime-29/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
+      "id": "empl-30845",
+      "title": "Preschool Storytime @Smithfields",
+      "venue": "Smithfields Branch Library",
+      "town": "East Stroudsburg",
+      "day": 41,
+      "start": "10:00",
+      "end": "11:00",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 3-5. Siblings welcome. Stories, songs, & coloring sheet or simple craft. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8708999999999918,
+        "y": 0.7752222222222225
+      },
+      "lat": 41.0023,
+      "lng": -75.1791,
+      "url": "https://monroepl.org/event/preschool-storytime-smithfields-14/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
+    },
+    {
       "id": "lcl-10012690",
       "title": "Stories with Cal & Newbery",
       "venue": "Lackawanna County Children’s Library",
@@ -14066,6 +17294,32 @@
       "source": "lcl",
       "audience": "community",
       "cluster": "41-scranton"
+    },
+    {
+      "id": "empl-30795",
+      "title": "Lapsit",
+      "venue": "Hughes Library",
+      "town": "Stroudsburg",
+      "day": 41,
+      "start": "11:00",
+      "end": "11:30",
+      "category": "community",
+      "price": "See site",
+      "indoor": true,
+      "featured": false,
+      "hidden": false,
+      "blurb": "Ages 1-2. Siblings welcome. Books, songs, & activities. Walk-in but space is limited.",
+      "tags": [],
+      "coords": {
+        "x": 0.8554999999999922,
+        "y": 0.7927777777777765
+      },
+      "lat": 40.9865,
+      "lng": -75.1945,
+      "url": "https://monroepl.org/event/lapsit-24/",
+      "recurring": null,
+      "source": "empl",
+      "audience": "community"
     },
     {
       "id": "lcl-10011555",
