@@ -16,8 +16,9 @@ import { shapeForecast } from '../src/lib/weather.js';
 
 // Route by feed type, not audience: a college can publish via Tribe (Wilkes) and
 // a community venue could in principle publish via the college-style feeds.
-const SOURCES = ALL_SOURCES.filter(s => s.type === 'tribe');
-const COLLEGE_SOURCES = ALL_SOURCES.filter(s => s.type !== 'tribe');
+const COMMUNITY_TYPES = new Set(['tribe', 'localist']);
+const SOURCES = ALL_SOURCES.filter(s => COMMUNITY_TYPES.has(s.type));
+const COLLEGE_SOURCES = ALL_SOURCES.filter(s => !COMMUNITY_TYPES.has(s.type));
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -191,8 +192,8 @@ function projectCoords(lat, lng) {
   return { x: Math.max(0.02, Math.min(0.98, x)), y: Math.max(0.02, Math.min(0.98, y)) };
 }
 
-function inBbox(lat, lng) {
-  return lat >= BBOX.latMin && lat <= BBOX.latMax && lng >= BBOX.lngMin && lng <= BBOX.lngMax;
+function inBbox(lat, lng, box = BBOX) {
+  return lat >= box.latMin && lat <= box.latMax && lng >= box.lngMin && lng <= box.lngMax;
 }
 
 function fixTown(t) {
@@ -588,6 +589,127 @@ async function fetchRssCollege(source, anchorYmd) {
     .filter(Boolean);
 }
 
+// ============ LOCALIST SOURCES ============
+// Localist's public API (/api/2/events) — used by DCNR's state park calendar.
+// Each entry is one occurrence: `event_instances` holds the instance(s) in range.
+
+const LOCALIST_PER_PAGE = 100; // API max
+const LOCALIST_MAX_PAGES = 10;
+const LOCALIST_PAGE_DELAY_MS = 1000; // robots.txt Crawl-Delay: 1
+
+const CANCELED_RX = /^\s*(cancell?ed|postponed)\b/i;
+
+function normalizeLocalist(raw, instance, anchorYmd, source) {
+  if (!raw || !instance) return null;
+  if (raw.status && raw.status !== 'live') return null;
+  // Virtual programs carry the park's geo but happen online — not a place to go.
+  if (raw.experience === 'virtual') return null;
+  const title = stripHtml(raw.title);
+  if (!title || CANCELED_RX.test(title)) return null;
+
+  const startD = instance.start ? new Date(instance.start) : null;
+  const sp = startD ? dateToETParts(startD) : null;
+  if (!sp) return null;
+  const day = dayOffset(`${sp.ymd} 00:00:00`, anchorYmd);
+  if (day < 0 || day >= HORIZON_DAYS) return null;
+
+  let start = '00:00';
+  let end = '23:59';
+  if (!instance.all_day) {
+    start = sp.hm;
+    const ep = instance.end ? dateToETParts(new Date(instance.end)) : null;
+    if (ep && ep.ymd === sp.ymd && ep.hm > start) {
+      end = ep.hm;
+    } else {
+      // No (same-day) end: assume 90 minutes, as the college feeds do.
+      const total = Math.min(
+        23 * 60 + 59,
+        Number(start.slice(0, 2)) * 60 + Number(start.slice(3)) + 90,
+      );
+      end = `${String(Math.floor(total / 60)).padStart(2, '0')}:${String(total % 60).padStart(2, '0')}`;
+    }
+  }
+
+  const lat = parseFloat(raw.geo?.latitude);
+  const lng = parseFloat(raw.geo?.longitude);
+  if (!(Number.isFinite(lat) && Number.isFinite(lng) && inBbox(lat, lng, source.bbox))) {
+    return null;
+  }
+
+  // DCNR files hikes under activities ("Hiking and Walking"), not categories.
+  const categories = [
+    ...(raw.filters?.event_categories || []),
+    ...(raw.filters?.event_activities || []),
+  ].map(c => ({ name: c.name }));
+  const tags = [...(raw.tags || []), ...(raw.keywords || [])].map(t => ({ name: String(t) }));
+  // Park programs that match no rule ("Holidays Naturally") still belong under
+  // outdoors rather than the generic community bucket.
+  const inferred = inferCategory({ title, categories, tags });
+  const category = inferred === DEFAULT_CATEGORY ? 'outdoor' : inferred;
+  const indoor = !OUTDOOR_RULES.test([title, ...categories.map(c => c.name)].join(' '));
+  const price = stripHtml(raw.ticket_cost || '') || (raw.free ? 'Free' : 'See site');
+
+  return {
+    id: `${source.id}-${instance.id || raw.id}`,
+    title,
+    venue: stripHtml(raw.location_name || '') || 'TBA',
+    town: fixTown(raw.geo?.city || '') || source.town || 'NEPA',
+    day,
+    start,
+    end,
+    category,
+    price,
+    indoor,
+    featured: false,
+    hidden: false,
+    blurb: stripHtml(raw.description_text || raw.description || '').slice(0, 320),
+    tags: [...categories, ...tags]
+      .map(t => stripHtml(t.name))
+      .filter(Boolean)
+      .slice(0, 5),
+    coords: projectCoords(lat, lng),
+    lat,
+    lng,
+    url: raw.localist_url || '',
+    recurring: raw.recurring ? 'Recurring' : null,
+    source: source.id,
+    audience: 'community',
+  };
+}
+
+function normalizeLocalistPage(json, anchorYmd, source) {
+  const out = [];
+  for (const { event: raw } of json?.events || []) {
+    for (const { event_instance: inst } of raw?.event_instances || []) {
+      const e = normalizeLocalist(raw, inst, anchorYmd, source);
+      if (e) out.push(e);
+    }
+  }
+  return out;
+}
+
+async function fetchLocalist(source, anchorYmd) {
+  const raw = [];
+  for (let page = 1; page <= LOCALIST_MAX_PAGES; page++) {
+    if (page > 1) await new Promise(r => setTimeout(r, LOCALIST_PAGE_DELAY_MS));
+    const url = `${source.api}?start=${anchorYmd}&days=${HORIZON_DAYS}&pp=${LOCALIST_PER_PAGE}&page=${page}`;
+    const res = await fetch(url, {
+      headers: { 'User-Agent': UA, Accept: 'application/json' },
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    });
+    if (!res.ok) throw new Error(`${source.name} ${res.status} on page ${page}`);
+    const j = await res.json();
+    raw.push(j);
+    if (!j.page || j.page.current >= j.page.total || !(j.events || []).length) break;
+  }
+  const count = raw.reduce((n, j) => n + (j.events || []).length, 0);
+  const seen = new Set();
+  const events = raw
+    .flatMap(j => normalizeLocalistPage(j, anchorYmd, source))
+    .filter(e => !seen.has(e.id) && seen.add(e.id));
+  return { count, events };
+}
+
 async function fetchCollegeSource(source, anchorYmd) {
   if (source.type === 'uos-json') return fetchUofSJson(source, anchorYmd);
   return fetchRssCollege(source, anchorYmd);
@@ -622,6 +744,13 @@ async function main() {
     try {
       // Only attempt 304 reuse if the previous run shares the same anchor date
       // (otherwise day offsets would be wrong).
+      if (source.type === 'localist') {
+        const { count, events } = await fetchLocalist(source, anchorYmd);
+        console.log(
+          `  [${source.id}] ${source.name}: ${count} raw, ${events.length} kept after window+bbox`,
+        );
+        return events;
+      }
       const canReuse = previousJson && previousJson.anchorDate === anchorYmd;
       const result = await fetchSource(
         source,
@@ -721,7 +850,12 @@ async function main() {
   );
 }
 
-main().catch(err => {
-  console.error(err);
-  process.exit(1);
-});
+export { normalizeLocalist, normalizeLocalistPage };
+
+// Run only when invoked directly, so tests can import the normalizers.
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch(err => {
+    console.error(err);
+    process.exit(1);
+  });
+}
